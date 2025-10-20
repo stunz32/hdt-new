@@ -1,0 +1,10 @@
+D:\cursor bots\HS Intel\Bootstrap\bin\x86\Debug\net472\Bootstrap.dll
+D:\cursor bots\HS Intel\Bootstrap\bin\x86\Debug\net472\Bootstrap.pdb
+D:\cursor bots\HS Intel\Bootstrap\obj\x86\Debug\net472\Bootstrap.csproj.AssemblyReference.cache
+D:\cursor bots\HS Intel\Bootstrap\obj\x86\Debug\net472\Bootstrap.GeneratedMSBuildEditorConfig.editorconfig
+D:\cursor bots\HS Intel\Bootstrap\obj\x86\Debug\net472\Bootstrap.AssemblyInfoInputs.cache
+D:\cursor bots\HS Intel\Bootstrap\obj\x86\Debug\net472\Bootstrap.AssemblyInfo.cs
+D:\cursor bots\HS Intel\Bootstrap\obj\x86\Debug\net472\Bootstrap.csproj.CoreCompileInputs.cache
+D:\cursor bots\HS Intel\Bootstrap\obj\x86\Debug\net472\Bootstrap.sourcelink.json
+D:\cursor bots\HS Intel\Bootstrap\obj\x86\Debug\net472\Bootstrap.dll
+D:\cursor bots\HS Intel\Bootstrap\obj\x86\Debug\net472\Bootstrap.pdb
